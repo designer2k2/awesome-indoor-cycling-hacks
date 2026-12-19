@@ -33,6 +33,7 @@ Hacks and Mods around your Indoor Cycling Training, let´s make it even more fun
 ## Training tools
 
 - [Flux](https://github.com/dvmarinoff/Flux) - Indoor Cycling App for Structured Training.
+- [Grimpa](https://www.grimpa.cc/) - 3D pixel-art indoor cycling app built from real OpenStreetMap roads and elevation. Free Roam anywhere on Earth, GPX import, ERG workouts, and native Zwift Click/Play/Ride support on Mac, Windows, iOS, Android, and browsers.
 - [Gymfuse](https://gymfuse.app/) - Desktop app for macOS and Windows that auto-syncs gym equipment (treadmills, bikes, rowers) via Bluetooth/ANT+ to Zwift, Strava, Garmin Connect, and Apple Health.
 - [PedalCraft](https://pedalcraft.online/) - Virtual shifting on smart trainers with a Zwift Click, Play or Ride, right in Chrome or Edge. Free rides up to 30 minutes, paid Pro version.
 - [Sauce for Zwift](https://github.com/SauceLLC/sauce4zwift) - Overlay for Zwift with more metrics.
