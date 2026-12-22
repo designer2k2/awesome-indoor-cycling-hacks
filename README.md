@@ -42,6 +42,7 @@ Hacks and Mods around your Indoor Cycling Training, let´s make it even more fun
 - [TrainingPeaks MCP](https://github.com/JamsusMaximus/trainingpeaks-mcp) - Connect TrainingPeaks to AI assistants. Query CTL/ATL/TSB history, compare power data across seasons.
 - [VeloVostra](https://velovostra.com/) - Strava-adaptive training planner that reshapes your week from your actual rides. Exports structured workouts to Zwift (.zwo) and FIT.
 - [VeloWorkout](https://veloworkout.com/) - Structured indoor cycling training plans, ERG workouts and power analytics for smart trainers.
+- [ZIDEKICK](https://github.com/zidekick/zidekick) - Bike computer for Zwift on a phone or tablet: ride data, navigation map and route planner. Runs locally on the Windows PC. Open source (MIT), free, in beta.
 - [Zwift on Linux](https://github.com/netbrain/zwift) - Docker image for Zwift on Linux.
 - [ZwiftPref](https://zwifthacks.com/zwiftpref/) - An app which helps you change settings for Zwift in the prefs.xml file in an easy and safe way.
 
