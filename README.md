@@ -32,6 +32,7 @@ Hacks and Mods around your Indoor Cycling Training, let´s make it even more fun
 
 ## Training tools
 
+- [BikeSight](https://bikesight.app/) - Checks your bike fit on the trainer from a phone video: knee, hip, back and elbow angles against target ranges for your riding style. Runs in the browser, the video is not uploaded. Free fit check, paid full report.
 - [Flux](https://github.com/dvmarinoff/Flux) - Indoor Cycling App for Structured Training.
 - [Grimpa](https://www.grimpa.cc/) - 3D pixel-art indoor cycling app built from real OpenStreetMap roads and elevation. Free Roam anywhere on Earth, GPX import, ERG workouts, and native Zwift Click/Play/Ride support on Mac, Windows, iOS, Android, and browsers.
 - [Gymfuse](https://gymfuse.app/) - Desktop app for macOS and Windows that auto-syncs gym equipment (treadmills, bikes, rowers) via Bluetooth/ANT+ to Zwift, Strava, Garmin Connect, and Apple Health.
