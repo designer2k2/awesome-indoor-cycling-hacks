@@ -38,6 +38,7 @@ Hacks and Mods around your Indoor Cycling Training, let´s make it even more fun
 - [Gymfuse](https://gymfuse.app/) - Desktop app for macOS and Windows that auto-syncs gym equipment (treadmills, bikes, rowers) via Bluetooth/ANT+ to Zwift, Strava, Garmin Connect, and Apple Health.
 - [Live Scout](https://race.vfworks.com/en/live-scout) - Race cockpit for Zwift on a phone, tablet or second screen, Apple TV setups included: group, draft, reserve, next segment and the power profile of every rider in your pen. Runs in the browser, in beta.
 - [PedalCraft](https://pedalcraft.online/) - Virtual shifting on smart trainers with a Zwift Click, Play or Ride, right in Chrome or Edge. Free rides up to 30 minutes, paid Pro version.
+- [RideGPX](https://ridegpx.app/) - Rides any GPX route, with its real gradients, through ten stylised 3D worlds. Windows, macOS, iOS and Android. Free core, paid extra worlds.
 - [Sauce for Zwift](https://github.com/SauceLLC/sauce4zwift) - Overlay for Zwift with more metrics.
 - [Tour du Pain](https://tourdupain.app/) - Browser-based indoor cycling game for smart trainers with voice chat while you ride, runs in Chrome or Edge.
 - [TrainingPeaks MCP](https://github.com/JamsusMaximus/trainingpeaks-mcp) - Connect TrainingPeaks to AI assistants. Query CTL/ATL/TSB history, compare power data across seasons.
